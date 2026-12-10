@@ -10,7 +10,8 @@
   "shell-version": [
     "46",
     "47",
-    "48"
+    "48",
+    "50"
   ],
   "url": "https://github.com/tyvsmith/hide-screen-sharing",
   "uuid": "hide-screen-sharing@tysmith.me",
